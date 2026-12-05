@@ -1,6 +1,6 @@
 # Hexium Launcher
 
-README MADE WITH AI IF YOU DONT UNDERSTAND SOMETHING ASK IN OUR DISCORD
+# README MADE WITH AI IF YOU DONT UNDERSTAND SOMETHING ASK IN OUR DISCORD
 
 An open-source desktop launcher and URI protocol handler for the Hexium 2020 client, built with C# and .NET WinForms.
 
